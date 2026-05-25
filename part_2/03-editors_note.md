@@ -1,0 +1,8 @@
+ # Editor's Note
+The raw output was structurally solid, but not ready to publish because it read more like a neutral analyst-style comparison than a branded marketing page. In several places, it positioned Adyen as stronger based on dimensions that were not relevant to the page's commercial purpose, such as company age and the number of named marketplace customers. It also treated Adyen's public pricing as more transparent than it is, missing caveats such as the minimum invoice depending on industry and business model and separate pricing for other Adyen products.
+ 
+The draft also included a "When might Adyen be worth considering" section that unnecessarily gave away too much strategic ground. Instead of naming one narrow area where Adyen might fairly be stronger, it listed several points that made Adyen look like the winner.
+
+I tightened the positioning around where Unlimit has the clearest advantage. I removed or softened sections that were fair in isolation but pulled the page too far toward "Adyen is better". I added CTA buttons. And I adjusted pricing language to reflect the nuance the raw output missed.
+
+The importance of a human editor lies in the judgement an LLM cannot reliably make. While the pipeline did not hallucinate any stats, it leaned too far in the other direction, producing something closer to a factual research summary than a publishable marketing page. It could not reliably decide which supported claims to emphasize, which concessions to keep, and where a marketing page should stop being neutral and start being strategic.

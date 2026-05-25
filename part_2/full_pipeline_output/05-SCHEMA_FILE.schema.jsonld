@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Unlimit vs. Adyen: Which is better for marketplace payments?",
+      "description": "Comparison page evaluating Unlimit and Adyen for marketplace payments, focused on geographic coverage, payment methods, payouts, split payments, pricing transparency, and compliance.",
+      "inLanguage": "en",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Unlimit"
+      },
+      "about": [
+        "Marketplace payments",
+        "Cross-border payments",
+        "Payment infrastructure"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Unlimit support more payment methods than Adyen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unlimit advertises 1,000+ payment methods. Adyen documents a specific named set for Adyen for Platforms rather than a comparable headline count, so a direct numeric comparison is not possible from the approved sources."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which provider covers Latin America and Africa better?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unlimit names coverage across 10 LATAM countries and three African countries: Kenya, Nigeria, and Tanzania. Adyen's formal acquiring regions do not include LATAM or Africa, making Unlimit the stronger fit for sellers in those markets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do both providers support split payments for multi-seller marketplaces?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Unlimit offers split payments with commission deduction and multi-seller distribution, and Adyen offers 13 split types via automatic or per-transaction API methods."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is pricing published for both?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Adyen publishes base pricing, but it comes with caveats, including a minimum invoice amount depending on industry and business model. Unlimit does not disclose pricing on its official pages and requires a direct enquiry from the start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are both PCI DSS compliant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, both hold PCI DSS Level 1 certification."
+          }
+        }
+      ]
+    }
+  ]
+}
